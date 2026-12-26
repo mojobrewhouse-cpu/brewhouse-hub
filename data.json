@@ -1,20 +1,20 @@
 {
-  "date": "Friday, December 25",
+  "date": "Saturday, December 26",
   "systemStatus": {
     "level": "attention",
-    "runTime": "2026-12-25T15:04:53Z",
-    "runLabel": "FRI DEC 25 REFRESH",
-    "headline": "THU DEC 24 (Christmas Eve) net $2,532 (-54.4% vs Wed), 111 guests, 69 orders ($36.70/order), labor 30.0%, discounts 8.3%. Wed Dec 23 final: net +12.9% vs last Wed, +22.8% vs 4-wk avg, labor 22.0%. Google Ads Dec 24: $18.49, 21 clicks, 0 conv. No Sling report for Christmas Day. Yelp not refreshed.",
+    "runTime": "2026-12-26T14:52:12Z",
+    "runLabel": "SAT DEC 26 REFRESH",
+    "headline": "FRI DEC 25: closed for Christmas ($0). THU DEC 24 final: net $2,532 (-41.6% vs last Thu, -30.3% vs 4-wk avg), labor 30.0% (vs 18.9% SDLW), discounts $379 incl. $150 gift-card promo. Google Ads Dec 25: no spend recorded. No Sling report yet for Dec 26. Yelp not refreshed.",
     "resolvedThisRun": [
-      "Toast Dec 24 group summary loaded (single-location detail not yet in).",
-      "Toast Dec 23 single-location detail loaded: net +12.9% vs SDLW, +22.8% vs 4-wk avg; labor 22.0% (vs 26.9% SDLW); voids $147.00 (14 items/12 orders).",
-      "Google Ads Dec 24 read via Supermetrics: 593 impr, 21 clicks, 0 conv, $18.49 (back under the $30 budget).",
+      "Toast Dec 25 group summary loaded: closed, all zeros.",
+      "Toast Dec 24 single-location detail loaded: net -41.6% vs SDLW, -30.3% vs 4-wk avg; labor $760 (30.0%); voids $31 (4 items/3 orders).",
+      "Google Ads Dec 25 via Supermetrics: no rows (no impressions/spend).",
       "TripAdvisor: no analytics emails in last 24h.",
       "Google reviews: no new review emails in last 3 days."
     ],
     "notResolvedThisRun": [
-      "Sling: no daily report for Fri Dec 25 received (likely closed for Christmas) -- dashboard still shows the Dec 24 schedule.",
-      "Toast Dec 24: labor 30.0% and discounts 8.3% of gross -- both above recent norms; detail email pending.",
+      "Sling: no daily report for Sat Dec 26 received at run time -- dashboard still shows the Dec 24 schedule.",
+      "Google Ads Dec 25 returned no data -- confirm campaign served (or was intentionally off) on Christmas.",
       "Google Business Profile asks about New Year's Day hours -- set holiday hours in Business Profile.",
       "Brewhouse Coffee: Google user-suggested hours 7:30 AM-12 PM daily -- verify in Business Profile whether it was applied.",
       "Yelp Ads not read: Chrome not available to the scheduled run; biz.yelp.com login also expired (data from Sep 28).",
@@ -22,54 +22,54 @@
     ]
   },
   "toast": {
-    "date": "Thursday, December 24",
-    "dateISO": "2026-12-24",
-    "net": 2532.15,
-    "netSales": 2532.15,
-    "gross": 2761.35,
-    "grossSales": 2761.35,
-    "guests": 111,
+    "date": "Friday, December 25",
+    "dateISO": "2026-12-25",
+    "net": 0.0,
+    "netSales": 0.0,
+    "gross": 0.0,
+    "grossSales": 0.0,
+    "guests": 0,
     "guestsDerived": false,
-    "orders": 69,
+    "orders": 0,
     "ordersDerived": false,
-    "checks": null,
-    "avgPerOrder": 36.7,
-    "avgOrder": 36.7,
-    "avgSalesPerOrder": 36.7,
-    "avgPerGuest": 22.81,
-    "avgSalesPerGuest": 22.81,
+    "checks": 0,
+    "avgPerOrder": 0.0,
+    "avgOrder": 0.0,
+    "avgSalesPerOrder": 0.0,
+    "avgPerGuest": 0.0,
+    "avgSalesPerGuest": 0.0,
     "avgPerCheck": null,
     "avgCheck": null,
-    "laborPct": 30.0,
-    "laborPctOfNet": 30.0,
-    "laborCost": 759.64,
-    "laborCostDerived": true,
-    "laborFlag": true,
-    "laborSeverity": "watch",
-    "discounts": 229.19,
-    "discountPct": 8.3,
+    "laborPct": 0.0,
+    "laborPctOfNet": 0.0,
+    "laborCost": 0.0,
+    "laborCostDerived": false,
+    "laborFlag": false,
+    "laborSeverity": "ok",
+    "discounts": 0.0,
+    "discountPct": 0.0,
     "discountsDerived": true,
-    "deferredSales": 200.0,
+    "deferredSales": 0.0,
     "refunds": 0.0,
     "refundTotal": 0.0,
-    "voidAmount": null,
+    "voidAmount": 0.0,
     "voidAmountDerived": false,
-    "voidItems": 4,
-    "voidOrders": null,
-    "takeoutOrders": 2,
-    "takeoutSales": 59.0,
+    "voidItems": 0,
+    "voidOrders": 0,
+    "takeoutOrders": 0,
+    "takeoutSales": 0.0,
     "dineInOrders": 0,
     "dineInSales": 0.0,
     "deliveryOrders": 0,
     "deliverySales": 0.0,
-    "cardPayments": 51,
+    "cardPayments": 0,
     "openOrders": 0,
-    "source": "Toast Group summary 'The Brewhouse Santa Barbara Group - Thursday, December 24' (2026-12-25T14:38Z). Single-location detail email not yet received at run time.",
-    "partial": true,
-    "detailPending": true,
+    "source": "Toast Group summary 'The Brewhouse Santa Barbara Group - Friday, December 25' (2026-12-26T14:15Z): all zeros.",
+    "partial": false,
+    "detailPending": false,
     "pending": false,
     "stale": false,
-    "lastUpdated": "2026-12-25T15:04:53Z",
+    "lastUpdated": "2026-12-26T14:52:12Z",
     "sdlw": null,
     "fourWeekAvg": null,
     "serviceType": [],
@@ -77,12 +77,15 @@
     "salesCategory": [],
     "orderType": [],
     "orderSource": [],
-    "netChangeVsPrevDayPct": -54.4,
+    "netChangeVsPrevDayPct": null,
     "netChangeVsSDLWPct": null,
     "netChangeVsPrev4Pct": null,
-    "comparison": "Thu Dec 24 (Christmas Eve) vs Wed Dec 23 net -54.4%. SDLW / 4-week comps pending single-location email.",
+    "comparison": "Closed for Christmas Day -- no comps. Last open day: Thu Dec 24 (see toastLastKnown).",
     "autoClockedOut": [],
-    "note": "Thu Dec 24 (Christmas Eve): net $2,532, gross $2,761, 111 guests, 69 orders ($36.70/order, $22.81/guest). Labor 30.0% of net (~$760). Discounts 8.3% of gross (~$229). $200 gift cards sold. 4 void items, 0 open orders. No auto-clock-outs."
+    "note": "Fri Dec 25 (Christmas Day): CLOSED -- $0 sales, 0 orders, 0 guests, 0% labor, no auto-clock-outs.",
+    "detailDiscounts": null,
+    "detailGross": null,
+    "closed": true
   },
   "toastLastKnown": {
     "date": "Thursday, December 24",
@@ -95,18 +98,18 @@
     "guestsDerived": false,
     "orders": 69,
     "ordersDerived": false,
-    "checks": null,
+    "checks": 70,
     "avgPerOrder": 36.7,
     "avgOrder": 36.7,
     "avgSalesPerOrder": 36.7,
     "avgPerGuest": 22.81,
     "avgSalesPerGuest": 22.81,
-    "avgPerCheck": null,
-    "avgCheck": null,
+    "avgPerCheck": 36.17,
+    "avgCheck": 36.17,
     "laborPct": 30.0,
     "laborPctOfNet": 30.0,
-    "laborCost": 759.64,
-    "laborCostDerived": true,
+    "laborCost": 760.15,
+    "laborCostDerived": false,
     "laborFlag": true,
     "laborSeverity": "watch",
     "discounts": 229.19,
@@ -115,10 +118,10 @@
     "deferredSales": 200.0,
     "refunds": 0.0,
     "refundTotal": 0.0,
-    "voidAmount": null,
+    "voidAmount": 31.0,
     "voidAmountDerived": false,
     "voidItems": 4,
-    "voidOrders": null,
+    "voidOrders": 3,
     "takeoutOrders": 2,
     "takeoutSales": 59.0,
     "dineInOrders": 0,
@@ -127,25 +130,177 @@
     "deliverySales": 0.0,
     "cardPayments": 51,
     "openOrders": 0,
-    "source": "Toast Group summary 'The Brewhouse Santa Barbara Group - Thursday, December 24' (2026-12-25T14:38Z). Single-location detail email not yet received at run time.",
-    "partial": true,
-    "detailPending": true,
+    "source": "Toast single-location detail '229 West Montecito Street - Thursday, December 24' (2026-12-25T15:39Z).",
+    "partial": false,
+    "detailPending": false,
     "pending": false,
     "stale": false,
-    "lastUpdated": "2026-12-25T15:04:53Z",
-    "sdlw": null,
-    "fourWeekAvg": null,
-    "serviceType": [],
-    "revenueCenter": [],
-    "salesCategory": [],
-    "orderType": [],
-    "orderSource": [],
+    "lastUpdated": "2026-12-26T14:52:12Z",
+    "sdlw": {
+      "net": 4337.7,
+      "gross": 4553.9,
+      "guests": 153,
+      "orders": 100,
+      "checks": 104,
+      "laborPct": 18.9,
+      "laborCost": 818.99,
+      "discounts": 216.2,
+      "voids": 39.0
+    },
+    "fourWeekAvg": {
+      "net": 3631.84,
+      "gross": 3794.39,
+      "guests": 93,
+      "orders": 64,
+      "checks": 66,
+      "laborPct": 18.2,
+      "laborCost": 659.64,
+      "discounts": 162.55,
+      "voids": 44.12
+    },
+    "serviceType": [
+      {
+        "name": "Dinner",
+        "gross": 1465.7,
+        "discounts": 158.0,
+        "net": 1307.7,
+        "pct": 51.6
+      },
+      {
+        "name": "Lunch",
+        "gross": 1256.65,
+        "discounts": 71.2,
+        "net": 1185.45,
+        "pct": 46.8
+      },
+      {
+        "name": "Expresso Service",
+        "gross": 39.0,
+        "discounts": 0.0,
+        "net": 39.0,
+        "pct": 1.5
+      },
+      {
+        "name": "Late Night",
+        "gross": 150.0,
+        "discounts": 150.0,
+        "net": 0.0,
+        "pct": 0.0
+      }
+    ],
+    "revenueCenter": [
+      {
+        "name": "Dining Room",
+        "gross": 2332.1,
+        "discounts": 372.0,
+        "net": 1960.1,
+        "pct": 77.4
+      },
+      {
+        "name": "Back Room",
+        "gross": 376.0,
+        "discounts": 1.0,
+        "net": 375.0,
+        "pct": 14.8
+      },
+      {
+        "name": "Patio",
+        "gross": 172.25,
+        "discounts": 0.0,
+        "net": 172.25,
+        "pct": 6.8
+      },
+      {
+        "name": "Front Patio",
+        "gross": 31.0,
+        "discounts": 6.2,
+        "net": 24.8,
+        "pct": 0.9
+      }
+    ],
+    "salesCategory": [
+      {
+        "name": "Food",
+        "gross": 1556.85,
+        "discounts": 129.2,
+        "net": 1427.65,
+        "pct": 56.3,
+        "items": 99
+      },
+      {
+        "name": "Draft Beer",
+        "gross": 512.5,
+        "discounts": 16.0,
+        "net": 496.5,
+        "pct": 19.6,
+        "items": 58
+      },
+      {
+        "name": "Liquor",
+        "gross": 532.0,
+        "discounts": 68.0,
+        "net": 464.0,
+        "pct": 18.3,
+        "items": 42
+      },
+      {
+        "name": "Wine",
+        "gross": 108.0,
+        "discounts": 16.0,
+        "net": 92.0,
+        "pct": 3.6,
+        "items": 12
+      },
+      {
+        "name": "NA Beverage",
+        "gross": 36.0,
+        "discounts": 0.0,
+        "net": 36.0,
+        "pct": 1.4,
+        "items": 7
+      },
+      {
+        "name": "Bottled Beer",
+        "gross": 16.0,
+        "discounts": 0.0,
+        "net": 16.0,
+        "pct": 0.6,
+        "items": 3
+      }
+    ],
+    "orderType": [
+      {
+        "name": "No Dining Option Behavior",
+        "gross": 2852.35,
+        "discounts": 379.2,
+        "net": 2473.15,
+        "pct": 97.6
+      },
+      {
+        "name": "Take-Out",
+        "gross": 59.0,
+        "discounts": 0.0,
+        "net": 59.0,
+        "pct": 2.3
+      }
+    ],
+    "orderSource": [
+      {
+        "name": "In Store",
+        "gross": 2911.35,
+        "discounts": 379.2,
+        "net": 2532.15,
+        "pct": 100.0
+      }
+    ],
     "netChangeVsPrevDayPct": -54.4,
-    "netChangeVsSDLWPct": null,
-    "netChangeVsPrev4Pct": null,
-    "comparison": "Thu Dec 24 (Christmas Eve) vs Wed Dec 23 net -54.4%. SDLW / 4-week comps pending single-location email.",
+    "netChangeVsSDLWPct": -41.6,
+    "netChangeVsPrev4Pct": -30.3,
+    "comparison": "Thu Dec 24 (Christmas Eve) vs last Thu (SDLW): net -41.6% ($2,532 vs $4,338); vs 4-wk avg -30.3%. Labor 30.0% vs 18.9% SDLW. Discounts $379 incl. $150 gift-card promo (Late Night).",
     "autoClockedOut": [],
-    "note": "Thu Dec 24 (Christmas Eve): net $2,532, gross $2,761, 111 guests, 69 orders ($36.70/order, $22.81/guest). Labor 30.0% of net (~$760). Discounts 8.3% of gross (~$229). $200 gift cards sold. 4 void items, 0 open orders. No auto-clock-outs."
+    "note": "Thu Dec 24 (Christmas Eve): net $2,532, 111 guests, 69 orders, 70 checks ($36.17 avg). Net -41.6% vs SDLW, -30.3% vs 4-wk avg. Labor $760 = 30.0% of net. Discounts $379 (incl. $150 on $350 gift cards). Voids $31 (4 items/3 orders).",
+    "detailDiscounts": 379.2,
+    "detailGross": 2911.35
   },
   "sling": {
     "date": "Thursday, December 24",
@@ -205,7 +360,7 @@
         "shift": null
       }
     ],
-    "note": "Thu Dec 24 (Christmas Eve): 7 employees / 7 shifts, 27.5 hrs, 2 off, 0 uncovered, 0 OT. 1 cook (Jose Esteban Romero), 2 bartenders (Tony Rincon, Katharine Brown), 3 servers (Christine Vargas, Osmar Beltran, Gabriel Lopez galindo), 1 busser (Cal Carter). | Dec 25 run: no Sling daily report for Fri Dec 25 (Christmas) received by 15:04Z -- showing Dec 24 schedule.",
+    "note": "Thu Dec 24 (Christmas Eve): 7 employees / 7 shifts, 27.5 hrs, 2 off, 0 uncovered, 0 OT. 1 cook (Jose Esteban Romero), 2 bartenders (Tony Rincon, Katharine Brown), 3 servers (Christine Vargas, Osmar Beltran, Gabriel Lopez galindo), 1 busser (Cal Carter). | Dec 26 run: no Sling daily report for Sat Dec 26 received by 2026-12-26T14:52:12Z -- still showing Dec 24 schedule.",
     "lastUpdated": "2026-12-24T15:00:26Z"
   },
   "slingLastKnown": {
@@ -331,22 +486,23 @@
     "lastUpdated": "2026-12-24T15:00:26Z"
   },
   "googleAds": {
-    "lastUpdated": "2026-12-25T15:04:53Z",
+    "lastUpdated": "2026-12-26T14:52:12Z",
     "accountDailyBudget": 30.0,
     "yesterday": {
-      "date": "December 24, 2026",
-      "spend": 18.49,
-      "impressions": 593,
-      "clicks": 21,
+      "date": "December 25, 2026",
+      "spend": 0.0,
+      "impressions": 0,
+      "clicks": 0,
       "conversions": 0.0,
-      "cpc": 0.88,
-      "ctr": 3.5,
+      "cpc": null,
+      "ctr": null,
       "clicksDerived": false,
       "conversionsCalculating": false,
       "overBudgetFlag": false,
       "overBudgetAbs": 0.0,
       "overBudgetPct": 0.0,
-      "note": "Dec 24 (acct 343-687-4835, read via Supermetrics API): 593 impr / 21 clicks / 3.5% CTR / $18.49 / 0 conv. All on Brewhouse | Search | Nov 2026. Under the $30 daily budget."
+      "noRowsReturned": true,
+      "note": "Dec 25 (acct 343-687-4835, via Supermetrics API): no rows returned for Christmas Day (Dec 23-24 rows returned fine), i.e. no impressions/spend recorded. Likely no serving on Christmas; re-check tomorrow in case data was late."
     },
     "campaigns": [
       {
@@ -473,10 +629,6 @@
     "consecutiveDaysOverBudget": 0,
     "recentDailySpend": [
       {
-        "date": "2026-12-09",
-        "spend": 21.96
-      },
-      {
         "date": "2026-12-10",
         "spend": 18.24
       },
@@ -531,6 +683,10 @@
       {
         "date": "2026-12-24",
         "spend": 18.49
+      },
+      {
+        "date": "2026-12-25",
+        "spend": 0.0
       }
     ],
     "budgetAlerts24h": 0,
@@ -668,7 +824,9 @@
     "actionable": false,
     "adReports24h": 0,
     "items": [],
-    "note": "Dec 25 run: no analytics@hm2.tripadvisor.com email in the last 24h."
+    "note": "Dec 25 run: no analytics@hm2.tripadvisor.com email in the last 24h.",
+    "lastChecked": "2026-12-26T14:52:12Z",
+    "note24h": "Dec 26 run: no analytics@hm2.tripadvisor.com emails in last 24h."
   },
   "reservations": {
     "lastUpdated": "2026-12-26",
@@ -727,8 +885,8 @@
     ]
   },
   "reviews": {
-    "lastUpdated": "2026-12-25T15:04:53Z",
-    "note": "Dec 25 run (email fallback; Chrome unavailable): no new-review Google Business Profile emails in last 3 days for The Brewhouse or Brewhouse Coffee (only the Dec 23 'New photos' email and Dec 22 New Year's Day hours prompt). Star ratings / review counts NOT re-read live; unanswered counts carried forward.",
+    "lastUpdated": "2026-12-26T14:52:12Z",
+    "note": "Dec 26 run (email fallback; Chrome unavailable): no new-review Google Business Profile emails in last 3 days for The Brewhouse or Brewhouse Coffee (only the Dec 23 'New photos' email). Star ratings / review counts NOT re-read live; unanswered counts carried forward.",
     "discrepancyFlag": true,
     "discrepancyDetail": "The per-profile 'Unreplied' tab widget (both on The Brewhouse and Brewhouse Coffee) undercounts unanswered reviews due to a non-responsive scroll region. The unified business.google.com/reviews console with pagination is the more reliable source and was used for this run's full recount.",
     "brewhouse": {
@@ -1014,212 +1172,227 @@
     "holidayHoursPrompt": "2026-12-22 GBP email: 'The Brewhouse, are you open on New Year's Day?' -- set New Year's Day (and Christmas Eve) holiday hours in Business Profile.",
     "holidayHoursPromptDate": "2026-12-22"
   },
-  "lastUpdated": "2026-12-25T15:04:53Z",
+  "lastUpdated": "2026-12-26T14:52:12Z",
   "toastPrevDay": {
-    "date": "Wednesday, December 23",
-    "dateISO": "2026-12-23",
-    "net": 5550.85,
-    "netSales": 5550.85,
-    "gross": 5776.3,
-    "grossSales": 5776.3,
-    "guests": 190,
+    "date": "Thursday, December 24",
+    "dateISO": "2026-12-24",
+    "net": 2532.15,
+    "netSales": 2532.15,
+    "gross": 2761.35,
+    "grossSales": 2761.35,
+    "guests": 111,
     "guestsDerived": false,
-    "orders": 140,
+    "orders": 69,
     "ordersDerived": false,
-    "checks": 140,
-    "avgPerOrder": 39.65,
-    "avgOrder": 39.65,
-    "avgSalesPerOrder": 39.65,
-    "avgPerGuest": 29.22,
-    "avgSalesPerGuest": 29.22,
-    "avgPerCheck": 39.65,
-    "avgCheck": 39.65,
-    "laborPct": 22.0,
-    "laborPctOfNet": 22.0,
-    "laborCost": 1218.93,
+    "checks": 70,
+    "avgPerOrder": 36.7,
+    "avgOrder": 36.7,
+    "avgSalesPerOrder": 36.7,
+    "avgPerGuest": 22.81,
+    "avgSalesPerGuest": 22.81,
+    "avgPerCheck": 36.17,
+    "avgCheck": 36.17,
+    "laborPct": 30.0,
+    "laborPctOfNet": 30.0,
+    "laborCost": 760.15,
     "laborCostDerived": false,
-    "laborFlag": false,
-    "laborSeverity": "ok",
-    "discounts": 225.45,
-    "discountPct": 3.9,
-    "discountsDerived": false,
-    "deferredSales": 0.0,
+    "laborFlag": true,
+    "laborSeverity": "watch",
+    "discounts": 229.19,
+    "discountPct": 8.3,
+    "discountsDerived": true,
+    "deferredSales": 200.0,
     "refunds": 0.0,
     "refundTotal": 0.0,
-    "voidAmount": 147.0,
+    "voidAmount": 31.0,
     "voidAmountDerived": false,
-    "voidItems": 14,
-    "voidOrders": 12,
-    "takeoutOrders": 0,
-    "takeoutSales": 0.0,
-    "dineInOrders": 1,
-    "dineInSales": 7.5,
+    "voidItems": 4,
+    "voidOrders": 3,
+    "takeoutOrders": 2,
+    "takeoutSales": 59.0,
+    "dineInOrders": 0,
+    "dineInSales": 0.0,
     "deliveryOrders": 0,
     "deliverySales": 0.0,
-    "cardPayments": 97,
-    "openOrders": 1,
-    "source": "Toast single-location detail '229 West Montecito Street - Wednesday, December 23' (2026-12-24T15:39Z).",
+    "cardPayments": 51,
+    "openOrders": 0,
+    "source": "Toast single-location detail '229 West Montecito Street - Thursday, December 24' (2026-12-25T15:39Z).",
     "partial": false,
     "detailPending": false,
     "pending": false,
     "stale": false,
-    "lastUpdated": "2026-12-25T15:04:53Z",
+    "lastUpdated": "2026-12-26T14:52:12Z",
     "sdlw": {
-      "net": 4918.4,
-      "gross": 5510.3,
-      "guests": 193,
-      "orders": 124,
-      "checks": 128,
-      "laborPct": 26.9,
-      "laborCost": 1323.37,
-      "discounts": 591.9,
-      "voids": 93.9
+      "net": 4337.7,
+      "gross": 4553.9,
+      "guests": 153,
+      "orders": 100,
+      "checks": 104,
+      "laborPct": 18.9,
+      "laborCost": 818.99,
+      "discounts": 216.2,
+      "voids": 39.0
     },
     "fourWeekAvg": {
-      "net": 4519.22,
-      "gross": 4813.7,
-      "guests": 179,
-      "orders": 112,
-      "checks": 115,
-      "laborPct": 25.6,
-      "laborCost": 1158.67,
-      "discounts": 294.48,
-      "voids": 79.98
+      "net": 3631.84,
+      "gross": 3794.39,
+      "guests": 93,
+      "orders": 64,
+      "checks": 66,
+      "laborPct": 18.2,
+      "laborCost": 659.64,
+      "discounts": 162.55,
+      "voids": 44.12
     },
     "serviceType": [
       {
         "name": "Dinner",
-        "gross": 4542.3,
-        "discounts": 180.95,
-        "net": 4361.35,
-        "pct": 78.5
+        "gross": 1465.7,
+        "discounts": 158.0,
+        "net": 1307.7,
+        "pct": 51.6
       },
       {
         "name": "Lunch",
-        "gross": 1234.0,
-        "discounts": 44.5,
-        "net": 1189.5,
-        "pct": 21.4
+        "gross": 1256.65,
+        "discounts": 71.2,
+        "net": 1185.45,
+        "pct": 46.8
+      },
+      {
+        "name": "Expresso Service",
+        "gross": 39.0,
+        "discounts": 0.0,
+        "net": 39.0,
+        "pct": 1.5
+      },
+      {
+        "name": "Late Night",
+        "gross": 150.0,
+        "discounts": 150.0,
+        "net": 0.0,
+        "pct": 0.0
       }
     ],
     "revenueCenter": [
       {
         "name": "Dining Room",
-        "gross": 4904.3,
-        "discounts": 220.45,
-        "net": 4683.85,
-        "pct": 84.3
+        "gross": 2332.1,
+        "discounts": 372.0,
+        "net": 1960.1,
+        "pct": 77.4
       },
       {
         "name": "Back Room",
-        "gross": 713.0,
-        "discounts": 4.0,
-        "net": 709.0,
-        "pct": 12.7
+        "gross": 376.0,
+        "discounts": 1.0,
+        "net": 375.0,
+        "pct": 14.8
       },
       {
         "name": "Patio",
-        "gross": 159.0,
-        "discounts": 1.0,
-        "net": 158.0,
-        "pct": 2.8
+        "gross": 172.25,
+        "discounts": 0.0,
+        "net": 172.25,
+        "pct": 6.8
+      },
+      {
+        "name": "Front Patio",
+        "gross": 31.0,
+        "discounts": 6.2,
+        "net": 24.8,
+        "pct": 0.9
       }
     ],
     "salesCategory": [
       {
         "name": "Food",
-        "gross": 2550.8,
-        "discounts": 110.45,
-        "net": 2440.35,
-        "pct": 43.9,
-        "items": 168
-      },
-      {
-        "name": "Liquor",
-        "gross": 1507.0,
-        "discounts": 44.0,
-        "net": 1463.0,
-        "pct": 26.3,
-        "items": 105
+        "gross": 1556.85,
+        "discounts": 129.2,
+        "net": 1427.65,
+        "pct": 56.3,
+        "items": 99
       },
       {
         "name": "Draft Beer",
-        "gross": 939.5,
-        "discounts": 19.0,
-        "net": 920.5,
-        "pct": 16.5,
-        "items": 112
+        "gross": 512.5,
+        "discounts": 16.0,
+        "net": 496.5,
+        "pct": 19.6,
+        "items": 58
+      },
+      {
+        "name": "Liquor",
+        "gross": 532.0,
+        "discounts": 68.0,
+        "net": 464.0,
+        "pct": 18.3,
+        "items": 42
       },
       {
         "name": "Wine",
-        "gross": 441.0,
-        "discounts": 12.0,
-        "net": 429.0,
-        "pct": 7.7,
-        "items": 43
-      },
-      {
-        "name": "Bottled Beer",
-        "gross": 193.0,
-        "discounts": 40.0,
-        "net": 153.0,
-        "pct": 2.7,
-        "items": 31
-      },
-      {
-        "name": "No sales category",
-        "gross": 90.5,
-        "discounts": 0.0,
-        "net": 90.5,
-        "pct": 1.6,
-        "items": 5
+        "gross": 108.0,
+        "discounts": 16.0,
+        "net": 92.0,
+        "pct": 3.6,
+        "items": 12
       },
       {
         "name": "NA Beverage",
-        "gross": 54.5,
+        "gross": 36.0,
         "discounts": 0.0,
-        "net": 54.5,
-        "pct": 0.9,
-        "items": 11
+        "net": 36.0,
+        "pct": 1.4,
+        "items": 7
+      },
+      {
+        "name": "Bottled Beer",
+        "gross": 16.0,
+        "discounts": 0.0,
+        "net": 16.0,
+        "pct": 0.6,
+        "items": 3
       }
     ],
     "orderType": [
       {
         "name": "No Dining Option Behavior",
-        "gross": 5761.3,
-        "discounts": 217.95,
-        "net": 5543.35,
-        "pct": 99.8
+        "gross": 2852.35,
+        "discounts": 379.2,
+        "net": 2473.15,
+        "pct": 97.6
       },
       {
-        "name": "Dine-In",
-        "gross": 15.0,
-        "discounts": 7.5,
-        "net": 7.5,
-        "pct": 0.1
+        "name": "Take-Out",
+        "gross": 59.0,
+        "discounts": 0.0,
+        "net": 59.0,
+        "pct": 2.3
       }
     ],
     "orderSource": [
       {
         "name": "In Store",
-        "gross": 5776.3,
-        "discounts": 225.45,
-        "net": 5550.85,
+        "gross": 2911.35,
+        "discounts": 379.2,
+        "net": 2532.15,
         "pct": 100.0
       }
     ],
-    "netChangeVsPrevDayPct": 47.6,
-    "netChangeVsSDLWPct": 12.9,
-    "netChangeVsPrev4Pct": 22.8,
-    "comparison": "Wed Dec 23 vs last Wed (SDLW): net +12.9% ($5,551 vs $4,918); vs 4-wk avg +22.8%. Labor 22.0% vs 26.9% SDLW.",
+    "netChangeVsPrevDayPct": -54.4,
+    "netChangeVsSDLWPct": -41.6,
+    "netChangeVsPrev4Pct": -30.3,
+    "comparison": "Thu Dec 24 (Christmas Eve) vs last Thu (SDLW): net -41.6% ($2,532 vs $4,338); vs 4-wk avg -30.3%. Labor 30.0% vs 18.9% SDLW. Discounts $379 incl. $150 gift-card promo (Late Night).",
     "autoClockedOut": [],
-    "note": "Wed Dec 23 final: net $5,551 (+12.9% vs SDLW $4,918, +22.8% vs 4-wk avg), 190 guests, 140 orders/checks ($39.65 avg). Labor $1,219 = 22.0% (SDLW 26.9%, 4-wk 25.6%). Discounts $225.45 (SDLW $591.90). Voids $147.00 (14 items/12 orders) vs $93.90 SDLW. Dinner 78.5% of net."
+    "note": "Thu Dec 24 (Christmas Eve): net $2,532, 111 guests, 69 orders, 70 checks ($36.17 avg). Net -41.6% vs SDLW, -30.3% vs 4-wk avg. Labor $760 = 30.0% of net. Discounts $379 (incl. $150 on $350 gift cards). Voids $31 (4 items/3 orders).",
+    "detailDiscounts": 379.2,
+    "detailGross": 2911.35
   },
   "toastPending": {
     "date": "2026-12-24",
-    "note": "Group summary loaded for Thu Dec 24; single-location detail not yet received at run time. Wed Dec 23 detail now loaded.",
-    "lastChecked": "2026-12-25T15:04:53Z",
-    "resolved": false
+    "note": "Thu Dec 24 single-location detail loaded on Dec 26 run. Fri Dec 25 closed (group summary all zeros).",
+    "lastChecked": "2026-12-26T14:52:12Z",
+    "resolved": true
   },
   "payroll": {
     "lastUpdated": "2026-09-24T11:10:00Z",
