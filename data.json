@@ -1,76 +1,74 @@
 {
-  "date": "Monday, December 28",
+  "date": "Tuesday, December 29",
   "systemStatus": {
     "level": "attention",
-    "runTime": "2026-12-28T14:52:07Z",
-    "runLabel": "MON DEC 28 REFRESH",
-    "headline": "SUN DEC 27: net $5,177 (117 orders, 191 guests), labor 23.5%, discounts 5.0% -- -1.0% vs Sat. Katharine Brown auto-clocked out. Google Ads Dec 27: $22.07 / 33 clicks / 0 conv. Mon Dec 28 Sling report not in yet. Yelp not refreshed.",
+    "runTime": "2026-12-29T15:01:32Z",
+    "runLabel": "TUE DEC 29 REFRESH",
+    "headline": "MON DEC 28: net $3,164 (70 orders, 127 guests), labor 25.1%, discounts 5.8% -- -38.9% vs Sun. Katharine Brown auto-clocked out again. Google Ads Dec 28: $15.63 / 21 clicks / 0 conv. Today: 7 staff, 29.25 hrs, 0 uncovered. Yelp not refreshed.",
     "resolvedThisRun": [
-      "Toast Dec 27 group summary loaded (net $5,176.95, labor 23.5%, discounts 5.0%).",
-      "Sling Dec 27 report loaded (arrived after yesterday's run): 10 staff, 46.75 hrs, 1 cook, 0 uncovered, 0 OT.",
-      "Google Ads Dec 27 via Supermetrics: 1,150 impr / 33 clicks / 0 conv / $22.07.",
+      "Toast Dec 28 group summary loaded (net $3,164.11, labor 25.1%, discounts 5.8%).",
+      "Sling Tue Dec 29 report loaded: 7 staff, 29.25 hrs, 1 cook, 0 uncovered, 0 OT (Mon Dec 28 report also back-filled into history).",
+      "Google Ads Dec 28 via Supermetrics: 1,063 impr / 21 clicks / 0 conv / $15.63.",
       "TripAdvisor: no analytics emails in last 24h.",
       "Google reviews: no new review emails in last 3 days."
     ],
     "notResolvedThisRun": [
-      "Sling: Mon Dec 28 daily report not received at run time -- dashboard shows the Dec 27 schedule.",
-      "Toast Dec 27: Katharine Brown was auto-clocked out -- fix her punch before payroll.",
-      "Toast Dec 27 single-location detail (order types, void $, SDLW, 4-wk avg) not yet received.",
+      "Toast Dec 28: Katharine Brown auto-clocked out (also on Dec 27) -- fix her punches.",
+      "Toast Dec 28 single-location detail (order types, void $, SDLW, 4-wk avg) not yet received.",
       "Google Business Profile: set New Year's Day holiday hours if not already done.",
-      "Brewhouse Coffee: Google user-suggested hours 7:30 AM-12 PM daily -- verify in Business Profile whether it was applied.",
       "Yelp Ads not read: Chrome not available to the scheduled run; biz.yelp.com login also expired (data from Sep 28).",
       "Google Ads and Google review stars/counts not read live in Chrome (Chrome unavailable); Supermetrics + email fallback used."
     ]
   },
   "toast": {
-    "date": "Sunday, December 27",
-    "dateISO": "2026-12-27",
-    "net": 5176.95,
-    "netSales": 5176.95,
-    "gross": 5451.95,
-    "grossSales": 5451.95,
-    "guests": 191,
+    "date": "Monday, December 28",
+    "dateISO": "2026-12-28",
+    "net": 3164.11,
+    "netSales": 3164.11,
+    "gross": 3358.01,
+    "grossSales": 3358.01,
+    "guests": 127,
     "guestsDerived": false,
-    "orders": 117,
+    "orders": 70,
     "ordersDerived": false,
-    "checks": 117,
-    "avgPerOrder": 44.25,
-    "avgOrder": 44.25,
-    "avgSalesPerOrder": 44.25,
-    "avgPerGuest": 27.1,
-    "avgSalesPerGuest": 27.1,
+    "checks": 70,
+    "avgPerOrder": 45.2,
+    "avgOrder": 45.2,
+    "avgSalesPerOrder": 45.2,
+    "avgPerGuest": 24.91,
+    "avgSalesPerGuest": 24.91,
     "avgPerCheck": null,
     "avgCheck": null,
-    "laborPct": 23.5,
-    "laborPctOfNet": 23.5,
-    "laborCost": 1216.58,
+    "laborPct": 25.1,
+    "laborPctOfNet": 25.1,
+    "laborCost": 794.19,
     "laborCostDerived": true,
     "laborFlag": false,
     "laborSeverity": "ok",
-    "discounts": 272.6,
-    "discountPct": 5.0,
+    "discounts": 194.76,
+    "discountPct": 5.8,
     "discountsDerived": true,
     "deferredSales": 0.0,
     "refunds": 0.0,
     "refundTotal": 0.0,
     "voidAmount": null,
     "voidAmountDerived": false,
-    "voidItems": 8,
+    "voidItems": 12,
     "voidOrders": null,
-    "takeoutOrders": 1,
-    "takeoutSales": 41.5,
-    "dineInOrders": 0,
-    "dineInSales": 0.0,
+    "takeoutOrders": 0,
+    "takeoutSales": 0.0,
+    "dineInOrders": 1,
+    "dineInSales": 8.5,
     "deliveryOrders": 0,
     "deliverySales": 0.0,
-    "cardPayments": 88,
+    "cardPayments": 55,
     "openOrders": 0,
-    "source": "Toast Group summary 'The Brewhouse Santa Barbara Group - Sunday, December 27' (2026-12-28T14:30Z). Single-location detail email not yet received at run time.",
+    "source": "Toast Group summary 'The Brewhouse Santa Barbara Group - Monday, December 28' (2026-12-29T14:32Z). Single-location detail email not yet received at run time.",
     "partial": false,
     "detailPending": true,
     "pending": false,
     "stale": false,
-    "lastUpdated": "2026-12-28T14:52:07Z",
+    "lastUpdated": "2026-12-29T15:01:32Z",
     "sdlw": {
       "net": null
     },
@@ -80,67 +78,67 @@
     "salesCategory": [],
     "orderType": [],
     "orderSource": [],
-    "netChangeVsPrevDayPct": -1.0,
+    "netChangeVsPrevDayPct": -38.9,
     "netChangeVsSDLWPct": null,
     "netChangeVsPrev4Pct": null,
-    "comparison": "vs Sat Dec 26 ($5,229): -1.0%. SDLW (Sun Dec 20) and 4-wk avg pending single-location detail.",
+    "comparison": "vs Sun Dec 27 ($5,177): -38.9%. SDLW (Mon Dec 21) and 4-wk avg pending single-location detail.",
     "autoClockedOut": [
       "Katharine Brown"
     ],
-    "note": "Sun Dec 27: net $5,176.95 / gross $5,451.95, 117 orders, 191 guests, avg $44.25/order, $27.10/guest. Labor 23.5% (~$1,217 derived), discounts 5.0% (~$273 derived), 8 void items, 0 open orders. Auto-clocked out: Katharine Brown.",
+    "note": "Mon Dec 28: net $3,164.11 / gross $3,358.01, 70 orders, 127 guests, avg $45.20/order, $24.91/guest. Labor 25.1% (~$794 derived), discounts 5.8% (~$195 derived), 12 void items, 0 open orders. Auto-clocked out: Katharine Brown (2nd night running).",
     "detailDiscounts": null,
     "detailGross": null,
     "closed": false
   },
   "toastLastKnown": {
-    "date": "Sunday, December 27",
-    "dateISO": "2026-12-27",
-    "net": 5176.95,
-    "netSales": 5176.95,
-    "gross": 5451.95,
-    "grossSales": 5451.95,
-    "guests": 191,
+    "date": "Monday, December 28",
+    "dateISO": "2026-12-28",
+    "net": 3164.11,
+    "netSales": 3164.11,
+    "gross": 3358.01,
+    "grossSales": 3358.01,
+    "guests": 127,
     "guestsDerived": false,
-    "orders": 117,
+    "orders": 70,
     "ordersDerived": false,
-    "checks": 117,
-    "avgPerOrder": 44.25,
-    "avgOrder": 44.25,
-    "avgSalesPerOrder": 44.25,
-    "avgPerGuest": 27.1,
-    "avgSalesPerGuest": 27.1,
+    "checks": 70,
+    "avgPerOrder": 45.2,
+    "avgOrder": 45.2,
+    "avgSalesPerOrder": 45.2,
+    "avgPerGuest": 24.91,
+    "avgSalesPerGuest": 24.91,
     "avgPerCheck": null,
     "avgCheck": null,
-    "laborPct": 23.5,
-    "laborPctOfNet": 23.5,
-    "laborCost": 1216.58,
+    "laborPct": 25.1,
+    "laborPctOfNet": 25.1,
+    "laborCost": 794.19,
     "laborCostDerived": true,
     "laborFlag": false,
     "laborSeverity": "ok",
-    "discounts": 272.6,
-    "discountPct": 5.0,
+    "discounts": 194.76,
+    "discountPct": 5.8,
     "discountsDerived": true,
     "deferredSales": 0.0,
     "refunds": 0.0,
     "refundTotal": 0.0,
     "voidAmount": null,
     "voidAmountDerived": false,
-    "voidItems": 8,
+    "voidItems": 12,
     "voidOrders": null,
-    "takeoutOrders": 1,
-    "takeoutSales": 41.5,
-    "dineInOrders": 0,
-    "dineInSales": 0.0,
+    "takeoutOrders": 0,
+    "takeoutSales": 0.0,
+    "dineInOrders": 1,
+    "dineInSales": 8.5,
     "deliveryOrders": 0,
     "deliverySales": 0.0,
-    "cardPayments": 88,
+    "cardPayments": 55,
     "openOrders": 0,
-    "source": "Toast Group summary 'The Brewhouse Santa Barbara Group - Sunday, December 27' (2026-12-28T14:30Z). Single-location detail email not yet received at run time.",
+    "source": "Toast Group summary 'The Brewhouse Santa Barbara Group - Monday, December 28' (2026-12-29T14:32Z). Single-location detail email not yet received at run time.",
     "partial": false,
     "detailPending": true,
     "pending": false,
     "stale": false,
-    "lastUpdated": "2026-12-28T14:52:07Z",
+    "lastUpdated": "2026-12-29T15:01:32Z",
     "sdlw": {
       "net": null
     },
@@ -150,37 +148,37 @@
     "salesCategory": [],
     "orderType": [],
     "orderSource": [],
-    "netChangeVsPrevDayPct": -1.0,
+    "netChangeVsPrevDayPct": -38.9,
     "netChangeVsSDLWPct": null,
     "netChangeVsPrev4Pct": null,
-    "comparison": "vs Sat Dec 26 ($5,229): -1.0%. SDLW (Sun Dec 20) and 4-wk avg pending single-location detail.",
+    "comparison": "vs Sun Dec 27 ($5,177): -38.9%. SDLW (Mon Dec 21) and 4-wk avg pending single-location detail.",
     "autoClockedOut": [
       "Katharine Brown"
     ],
-    "note": "Sun Dec 27: net $5,176.95 / gross $5,451.95, 117 orders, 191 guests, avg $44.25/order, $27.10/guest. Labor 23.5% (~$1,217 derived), discounts 5.0% (~$273 derived), 8 void items, 0 open orders. Auto-clocked out: Katharine Brown.",
+    "note": "Mon Dec 28: net $3,164.11 / gross $3,358.01, 70 orders, 127 guests, avg $45.20/order, $24.91/guest. Labor 25.1% (~$794 derived), discounts 5.8% (~$195 derived), 12 void items, 0 open orders. Auto-clocked out: Katharine Brown (2nd night running).",
     "detailDiscounts": null,
     "detailGross": null,
     "closed": false
   },
   "sling": {
-    "date": "Sunday, December 27",
-    "count": 10,
-    "shifts": 10,
-    "hours": 46.75,
+    "date": "Tuesday, December 29",
+    "count": 7,
+    "shifts": 7,
+    "hours": 29.25,
     "uncovered": 0,
     "overtime": 0,
     "employeesOff": 2,
     "pending": false,
-    "nextDayPending": true,
-    "stale": true,
+    "nextDayPending": false,
+    "stale": false,
     "kitchenCoverageFlag": false,
     "kitchenCoverageSeverity": "ok",
     "cooksScheduled": 1,
     "bartendersScheduled": 2,
-    "serversScheduled": 5,
+    "serversScheduled": 3,
     "baristasScheduled": 0,
     "bussersScheduled": 1,
-    "barbacksScheduled": 1,
+    "barbacksScheduled": 0,
     "managersScheduled": 0,
     "overtimeFlag": false,
     "staff": [
@@ -190,28 +188,13 @@
         "shift": null
       },
       {
-        "name": "Christine Vargas",
+        "name": "Tony Rincon",
         "role": "Bartender",
         "shift": null
       },
       {
-        "name": "Osmar Beltran",
+        "name": "Christine Vargas",
         "role": "Server",
-        "shift": null
-      },
-      {
-        "name": "Nathan Smith",
-        "role": "Server",
-        "shift": null
-      },
-      {
-        "name": "Gabriel Lopez galindo",
-        "role": "Barback",
-        "shift": null
-      },
-      {
-        "name": "Mateo Torres",
-        "role": "Busser",
         "shift": null
       },
       {
@@ -220,43 +203,43 @@
         "shift": null
       },
       {
-        "name": "Katharine Brown",
+        "name": "Andrew Turner",
         "role": "Bartender",
         "shift": null
       },
       {
-        "name": "Julianna Ornelas",
+        "name": "Gabriel Lopez galindo",
         "role": "Server",
         "shift": null
       },
       {
-        "name": "Bri Kelley",
-        "role": "Server",
+        "name": "Mateo Torres",
+        "role": "Busser",
         "shift": null
       }
     ],
-    "note": "Sun Dec 27: 10 employees / 10 shifts, 46.75 hrs, 2 off, 0 uncovered, 0 OT. 1 cook (Isael Salvador Narciso), 2 bartenders, 5 servers, 1 barback, 1 busser. | Dec 28 run: Mon Dec 28 Sling report not yet received at run time -- showing Dec 27 schedule.",
-    "lastUpdated": "2026-12-27T15:00:27Z"
+    "note": "Tue Dec 29: 7 employees / 7 shifts, 29.25 hrs, 2 off, 0 uncovered, 0 OT. 1 cook (Isael Salvador Narciso), 2 bartenders, 3 servers, 1 busser.",
+    "lastUpdated": "2026-12-29T15:00:31Z"
   },
   "slingLastKnown": {
-    "date": "Sunday, December 27",
-    "count": 10,
-    "shifts": 10,
-    "hours": 46.75,
+    "date": "Tuesday, December 29",
+    "count": 7,
+    "shifts": 7,
+    "hours": 29.25,
     "uncovered": 0,
     "overtime": 0,
     "employeesOff": 2,
     "pending": false,
-    "nextDayPending": true,
-    "stale": true,
+    "nextDayPending": false,
+    "stale": false,
     "kitchenCoverageFlag": false,
     "kitchenCoverageSeverity": "ok",
     "cooksScheduled": 1,
     "bartendersScheduled": 2,
-    "serversScheduled": 5,
+    "serversScheduled": 3,
     "baristasScheduled": 0,
     "bussersScheduled": 1,
-    "barbacksScheduled": 1,
+    "barbacksScheduled": 0,
     "managersScheduled": 0,
     "overtimeFlag": false,
     "staff": [
@@ -266,28 +249,13 @@
         "shift": null
       },
       {
-        "name": "Christine Vargas",
+        "name": "Tony Rincon",
         "role": "Bartender",
         "shift": null
       },
       {
-        "name": "Osmar Beltran",
+        "name": "Christine Vargas",
         "role": "Server",
-        "shift": null
-      },
-      {
-        "name": "Nathan Smith",
-        "role": "Server",
-        "shift": null
-      },
-      {
-        "name": "Gabriel Lopez galindo",
-        "role": "Barback",
-        "shift": null
-      },
-      {
-        "name": "Mateo Torres",
-        "role": "Busser",
         "shift": null
       },
       {
@@ -296,43 +264,43 @@
         "shift": null
       },
       {
-        "name": "Katharine Brown",
+        "name": "Andrew Turner",
         "role": "Bartender",
         "shift": null
       },
       {
-        "name": "Julianna Ornelas",
+        "name": "Gabriel Lopez galindo",
         "role": "Server",
         "shift": null
       },
       {
-        "name": "Bri Kelley",
-        "role": "Server",
+        "name": "Mateo Torres",
+        "role": "Busser",
         "shift": null
       }
     ],
-    "note": "Sun Dec 27: 10 employees / 10 shifts, 46.75 hrs, 2 off, 0 uncovered, 0 OT. 1 cook (Isael Salvador Narciso), 2 bartenders, 5 servers, 1 barback, 1 busser. | Dec 28 run: Mon Dec 28 Sling report not yet received at run time -- showing Dec 27 schedule.",
-    "lastUpdated": "2026-12-27T15:00:27Z"
+    "note": "Tue Dec 29: 7 employees / 7 shifts, 29.25 hrs, 2 off, 0 uncovered, 0 OT. 1 cook (Isael Salvador Narciso), 2 bartenders, 3 servers, 1 busser.",
+    "lastUpdated": "2026-12-29T15:00:31Z"
   },
   "slingToday": {
-    "date": "Sunday, December 27",
-    "count": 10,
-    "shifts": 10,
-    "hours": 46.75,
+    "date": "Tuesday, December 29",
+    "count": 7,
+    "shifts": 7,
+    "hours": 29.25,
     "uncovered": 0,
     "overtime": 0,
     "employeesOff": 2,
     "pending": false,
-    "nextDayPending": true,
-    "stale": true,
+    "nextDayPending": false,
+    "stale": false,
     "kitchenCoverageFlag": false,
     "kitchenCoverageSeverity": "ok",
     "cooksScheduled": 1,
     "bartendersScheduled": 2,
-    "serversScheduled": 5,
+    "serversScheduled": 3,
     "baristasScheduled": 0,
     "bussersScheduled": 1,
-    "barbacksScheduled": 1,
+    "barbacksScheduled": 0,
     "managersScheduled": 0,
     "overtimeFlag": false,
     "staff": [
@@ -342,28 +310,13 @@
         "shift": null
       },
       {
-        "name": "Christine Vargas",
+        "name": "Tony Rincon",
         "role": "Bartender",
         "shift": null
       },
       {
-        "name": "Osmar Beltran",
+        "name": "Christine Vargas",
         "role": "Server",
-        "shift": null
-      },
-      {
-        "name": "Nathan Smith",
-        "role": "Server",
-        "shift": null
-      },
-      {
-        "name": "Gabriel Lopez galindo",
-        "role": "Barback",
-        "shift": null
-      },
-      {
-        "name": "Mateo Torres",
-        "role": "Busser",
         "shift": null
       },
       {
@@ -372,42 +325,42 @@
         "shift": null
       },
       {
-        "name": "Katharine Brown",
+        "name": "Andrew Turner",
         "role": "Bartender",
         "shift": null
       },
       {
-        "name": "Julianna Ornelas",
+        "name": "Gabriel Lopez galindo",
         "role": "Server",
         "shift": null
       },
       {
-        "name": "Bri Kelley",
-        "role": "Server",
+        "name": "Mateo Torres",
+        "role": "Busser",
         "shift": null
       }
     ],
-    "note": "Sun Dec 27: 10 employees / 10 shifts, 46.75 hrs, 2 off, 0 uncovered, 0 OT. 1 cook (Isael Salvador Narciso), 2 bartenders, 5 servers, 1 barback, 1 busser. | Dec 28 run: Mon Dec 28 Sling report not yet received at run time -- showing Dec 27 schedule.",
-    "lastUpdated": "2026-12-27T15:00:27Z"
+    "note": "Tue Dec 29: 7 employees / 7 shifts, 29.25 hrs, 2 off, 0 uncovered, 0 OT. 1 cook (Isael Salvador Narciso), 2 bartenders, 3 servers, 1 busser.",
+    "lastUpdated": "2026-12-29T15:00:31Z"
   },
   "googleAds": {
-    "lastUpdated": "2026-12-28T14:52:07Z",
+    "lastUpdated": "2026-12-29T15:01:32Z",
     "accountDailyBudget": 30.0,
     "yesterday": {
-      "date": "December 27, 2026",
-      "spend": 22.07,
-      "impressions": 1150,
-      "clicks": 33,
+      "date": "December 28, 2026",
+      "spend": 15.63,
+      "impressions": 1063,
+      "clicks": 21,
       "conversions": 0.0,
-      "cpc": 0.67,
-      "ctr": 2.9,
+      "cpc": 0.74,
+      "ctr": 2.0,
       "clicksDerived": false,
       "conversionsCalculating": false,
       "overBudgetFlag": false,
       "overBudgetAbs": 0.0,
       "overBudgetPct": 0.0,
       "noRowsReturned": false,
-      "note": "Dec 27 (acct 343-687-4835, via Supermetrics API): 1,150 impr / 33 clicks / 0 conv / $22.07. Dec 26 re-checked: 939 / 37 / 1 / $26.60 (unchanged)."
+      "note": "Dec 28 (acct 343-687-4835, via Supermetrics API): 1,063 impr / 21 clicks / 0 conv / $15.63. Dec 27 re-checked: 1,150 / 33 / 0 / $22.07 (unchanged)."
     },
     "campaigns": [
       {
@@ -534,10 +487,6 @@
     "consecutiveDaysOverBudget": 0,
     "recentDailySpend": [
       {
-        "date": "2026-12-12",
-        "spend": 19.0
-      },
-      {
         "date": "2026-12-13",
         "spend": 24.48
       },
@@ -592,10 +541,14 @@
       {
         "date": "2026-12-27",
         "spend": 22.07
+      },
+      {
+        "date": "2026-12-28",
+        "spend": 15.63
       }
     ],
     "budgetAlerts24h": 0,
-    "runNote": "Dec 28 run: Dec 27 numbers via Supermetrics API (Chrome unavailable).",
+    "runNote": "Dec 29 run: Dec 28 numbers via Supermetrics API (Chrome unavailable).",
     "overBudgetFlag": false,
     "overspendStreakBroken": true,
     "note": "LIVE read 2026-09-28T14:23:08Z (Yesterday = Sep 27).",
@@ -615,7 +568,7 @@
       "conversions": 0.0
     },
     "carriedForward": false,
-    "lastChecked": "2026-12-28T14:52:07Z"
+    "lastChecked": "2026-12-29T15:01:32Z"
   },
   "yelpAds": {
     "lastUpdated": "2026-09-28T14:23:08Z -- LIVE, biz.yelp.com Ad performance",
@@ -716,12 +669,12 @@
     "carriedForwardThisRun": true,
     "staleFlag": true,
     "staleNote": "Nov 7 run: Yelp for Business login expired again; metrics carried forward from 2026-09-28T14:23:08Z.",
-    "runNote": "Dec 22 run: not read -- Claude in Chrome not available to the scheduled run; biz.yelp.com login also expired. Values carried forward.",
+    "runNote": "Dec 29 run: not refreshed -- Chrome not available to the scheduled run; biz.yelp.com login also expired (data from Sep 28).",
     "loginExpired": true,
     "scrapeStatus": "NOT RUN 2026-12-05: Claude in Chrome unavailable to the scheduled run (and Yelp login was already expired)",
     "scrapeFailed": true,
     "scrapeError": "biz.yelp.com redirected to login on 2026-11-12 run; values carried from last live read.",
-    "lastChecked": "2026-12-22T15:05:00Z",
+    "lastChecked": "2026-12-29T15:01:32Z",
     "stale": true
   },
   "tripAdvisor": {
@@ -730,8 +683,8 @@
     "adReports24h": 0,
     "items": [],
     "note": "Dec 25 run: no analytics@hm2.tripadvisor.com email in the last 24h.",
-    "lastChecked": "2026-12-28T14:52:07Z",
-    "note24h": "Dec 28 run: no analytics@hm2.tripadvisor.com emails in last 24h."
+    "lastChecked": "2026-12-29T15:01:32Z",
+    "note24h": "Dec 29 run: no analytics@hm2.tripadvisor.com emails in last 24h."
   },
   "reservations": {
     "lastUpdated": "2026-12-29",
@@ -750,7 +703,7 @@
   },
   "reviews": {
     "lastUpdated": "2026-12-27T14:52:02Z",
-    "note": "Dec 28 run (email fallback; Chrome unavailable): no Google Business Profile emails in last 3 days for The Brewhouse or Brewhouse Coffee. Star ratings / review counts NOT re-read live; unanswered counts carried forward.",
+    "note": "Dec 29 run (email fallback; Chrome unavailable): no Google Business Profile emails in last 3 days for The Brewhouse or Brewhouse Coffee. Star ratings / review counts NOT re-read live; unanswered counts carried forward.",
     "discrepancyFlag": true,
     "discrepancyDetail": "The per-profile 'Unreplied' tab widget (both on The Brewhouse and Brewhouse Coffee) undercounts unanswered reviews due to a non-responsive scroll region. The unified business.google.com/reviews console with pagination is the more reliable source and was used for this run's full recount.",
     "brewhouse": {
@@ -995,7 +948,7 @@
       "profile": "The Brewhouse",
       "note": "Google Business Profile email: posts aren't highlighted after 6 months -- create a new post."
     },
-    "lastChecked": "2026-12-28T14:52:07Z"
+    "lastChecked": "2026-12-29T15:01:32Z"
   },
   "yelpInquiries": {
     "lastUpdated": "2026-10-03T11:15:00Z",
@@ -1037,58 +990,58 @@
     "holidayHoursPrompt": "2026-12-22 GBP email: 'The Brewhouse, are you open on New Year's Day?' -- set New Year's Day (and Christmas Eve) holiday hours in Business Profile.",
     "holidayHoursPromptDate": "2026-12-22"
   },
-  "lastUpdated": "2026-12-28T14:52:07Z",
+  "lastUpdated": "2026-12-29T15:01:32Z",
   "toastPrevDay": {
-    "date": "Saturday, December 26",
-    "dateISO": "2026-12-26",
-    "net": 5229.05,
-    "netSales": 5229.05,
-    "gross": 5406.7,
-    "grossSales": 5406.7,
-    "guests": 209,
+    "date": "Sunday, December 27",
+    "dateISO": "2026-12-27",
+    "net": 5176.95,
+    "netSales": 5176.95,
+    "gross": 5451.95,
+    "grossSales": 5451.95,
+    "guests": 191,
     "guestsDerived": false,
-    "orders": 104,
+    "orders": 117,
     "ordersDerived": false,
-    "checks": 104,
-    "avgPerOrder": 50.28,
-    "avgOrder": 50.28,
-    "avgSalesPerOrder": 50.28,
-    "avgPerGuest": 25.02,
-    "avgSalesPerGuest": 25.02,
+    "checks": 117,
+    "avgPerOrder": 44.25,
+    "avgOrder": 44.25,
+    "avgSalesPerOrder": 44.25,
+    "avgPerGuest": 27.1,
+    "avgSalesPerGuest": 27.1,
     "avgPerCheck": null,
     "avgCheck": null,
-    "laborPct": 24.4,
-    "laborPctOfNet": 24.4,
-    "laborCost": 1275.89,
+    "laborPct": 23.5,
+    "laborPctOfNet": 23.5,
+    "laborCost": 1216.58,
     "laborCostDerived": true,
     "laborFlag": false,
     "laborSeverity": "ok",
-    "discounts": 178.42,
-    "discountPct": 3.3,
+    "discounts": 272.6,
+    "discountPct": 5.0,
     "discountsDerived": true,
-    "deferredSales": 100.0,
+    "deferredSales": 0.0,
     "refunds": 0.0,
     "refundTotal": 0.0,
     "voidAmount": null,
     "voidAmountDerived": false,
-    "voidItems": 12,
+    "voidItems": 8,
     "voidOrders": null,
-    "takeoutOrders": null,
-    "takeoutSales": null,
-    "dineInOrders": null,
-    "dineInSales": null,
-    "deliveryOrders": null,
-    "deliverySales": null,
-    "cardPayments": 71,
+    "takeoutOrders": 1,
+    "takeoutSales": 41.5,
+    "dineInOrders": 0,
+    "dineInSales": 0.0,
+    "deliveryOrders": 0,
+    "deliverySales": 0.0,
+    "cardPayments": 88,
     "openOrders": 0,
-    "source": "Toast Group summary 'The Brewhouse Santa Barbara Group - Saturday, December 26' (2026-12-27T14:36Z). Single-location detail email not yet received at run time.",
+    "source": "Toast Group summary 'The Brewhouse Santa Barbara Group - Sunday, December 27' (2026-12-28T14:30Z). Single-location detail email not yet received at run time.",
     "partial": false,
     "detailPending": true,
     "pending": false,
     "stale": false,
-    "lastUpdated": "2026-12-27T14:52:02Z",
+    "lastUpdated": "2026-12-28T14:52:07Z",
     "sdlw": {
-      "net": 12964.0
+      "net": null
     },
     "fourWeekAvg": null,
     "serviceType": [],
@@ -1096,20 +1049,22 @@
     "salesCategory": [],
     "orderType": [],
     "orderSource": [],
-    "netChangeVsPrevDayPct": null,
-    "netChangeVsSDLWPct": -59.7,
+    "netChangeVsPrevDayPct": -1.0,
+    "netChangeVsSDLWPct": null,
     "netChangeVsPrev4Pct": null,
-    "comparison": "vs Sat Dec 19 (SDLW, $12,964 -- unusually high day): -59.7%. Prev day Fri Dec 25 closed (Christmas). 4-wk avg pending single-location detail.",
-    "autoClockedOut": [],
-    "note": "Sat Dec 26: net $5,229.05 / gross $5,406.70, 104 orders, 209 guests, avg $50.28/order, $25.02/guest. Labor 24.4% (~$1,276 derived), discounts 3.3% (~$178 derived), $100 gift cards, 12 void items, 0 open orders, no auto-clock-outs.",
+    "comparison": "vs Sat Dec 26 ($5,229): -1.0%. SDLW (Sun Dec 20) and 4-wk avg pending single-location detail.",
+    "autoClockedOut": [
+      "Katharine Brown"
+    ],
+    "note": "Sun Dec 27: net $5,176.95 / gross $5,451.95, 117 orders, 191 guests, avg $44.25/order, $27.10/guest. Labor 23.5% (~$1,217 derived), discounts 5.0% (~$273 derived), 8 void items, 0 open orders. Auto-clocked out: Katharine Brown.",
     "detailDiscounts": null,
     "detailGross": null,
     "closed": false
   },
   "toastPending": {
-    "date": "2026-12-27",
-    "note": "Sun Dec 27 group summary loaded; single-location detail (order types, voids $, SDLW, 4-wk avg) not yet received at run time.",
-    "lastChecked": "2026-12-28T14:52:07Z",
+    "date": "2026-12-28",
+    "note": "Mon Dec 28 group summary loaded; single-location detail (order types, voids $, SDLW, 4-wk avg) not yet received at run time.",
+    "lastChecked": "2026-12-29T15:01:32Z",
     "resolved": false
   },
   "payroll": {
@@ -1359,260 +1314,6 @@
     "note": "RECORD DAY. Net $16,721.45 is +99.2% vs Saturday Aug 15 and +86.0% vs the 4-Saturday average, on FEWER guests (278, -8.9%) and FEWER orders (181, -11.3%). Avg check $88.01 vs $38.68 SDLW (+127.5%). The lift is almost entirely Dining Room ($13,588.70 net, 81.2% of the day, $123.53 net/order) and it is beverage-led: Liquor $4,425 on 289 items and Bottled Beer $2,011 on 329 items, both far above a normal Saturday. This has the shape of a large private/buyout event in the Dining Room, not organic walk-in volume -- confirm before treating it as a trend. Labor landed at 13.3% of net (best ratio in the file) purely because the revenue denominator exploded; the roster was a normal 13 people / 82.25 hrs. Voids $259.50 across 16 orders (+241% vs SDLW) is the one cost flag."
   },
   "slingHistory": [
-    {
-      "date": "Sunday, September 6",
-      "count": 13,
-      "shifts": 13,
-      "hours": 70.41,
-      "overtime": 0
-    },
-    {
-      "date": "Monday, September 7",
-      "count": 6,
-      "shifts": 6,
-      "hours": 24.5,
-      "uncovered": 0,
-      "overtime": 0
-    },
-    {
-      "date": "Tuesday, September 8",
-      "count": 7,
-      "shifts": 7,
-      "hours": 31.75,
-      "overtime": 0
-    },
-    {
-      "date": "Wednesday, September 9",
-      "count": 8,
-      "shifts": 9,
-      "hours": 33.75,
-      "uncovered": 0,
-      "overtime": 0,
-      "cooks": 1
-    },
-    {
-      "date": "Thursday, September 10",
-      "count": 8,
-      "shifts": 8,
-      "hours": 38.75,
-      "uncovered": 0,
-      "overtime": 0,
-      "cooks": 0
-    },
-    {
-      "date": "Friday, September 11",
-      "count": 12,
-      "shifts": 14,
-      "hours": 63.75,
-      "uncovered": 0,
-      "overtime": 0,
-      "cooks": 1
-    },
-    {
-      "date": "Saturday, September 12",
-      "count": 11,
-      "shifts": 12,
-      "hours": 60.0,
-      "uncovered": 0,
-      "overtime": 0,
-      "cooks": 1
-    },
-    {
-      "date": "Sunday, September 13",
-      "count": 11,
-      "shifts": 12,
-      "hours": 53.0,
-      "uncovered": 0,
-      "overtime": 0,
-      "cooks": 1
-    },
-    {
-      "date": "Monday, September 14",
-      "count": 7,
-      "shifts": 7,
-      "hours": 29.75,
-      "uncovered": 0,
-      "overtime": 0,
-      "cooks": 1
-    },
-    {
-      "date": "Tuesday, September 15",
-      "count": 8,
-      "shifts": 8,
-      "hours": 37.53,
-      "uncovered": 0,
-      "overtime": 0,
-      "cooks": 1
-    },
-    {
-      "date": "Wednesday, September 16",
-      "count": 7,
-      "shifts": 7,
-      "hours": 31.5,
-      "uncovered": 0,
-      "overtime": 0,
-      "cooks": 1
-    },
-    {
-      "date": "Thursday, September 17",
-      "count": 9,
-      "shifts": 9,
-      "hours": 44.0,
-      "uncovered": 0,
-      "overtime": 0,
-      "cooks": 1
-    },
-    {
-      "date": "Friday, September 18",
-      "count": 10,
-      "shifts": 12,
-      "hours": 58.0,
-      "uncovered": 0,
-      "overtime": 0,
-      "cooks": 1
-    },
-    {
-      "date": "Saturday, September 19",
-      "count": 13,
-      "shifts": 13,
-      "hours": 61.0,
-      "uncovered": 0,
-      "overtime": 0,
-      "cooksScheduled": 1
-    },
-    {
-      "date": "Sunday, September 20",
-      "count": 10,
-      "shifts": 11,
-      "hours": 49.25,
-      "overtime": 0
-    },
-    {
-      "date": "Monday, September 21",
-      "count": 8,
-      "shifts": 8,
-      "hours": 34.5,
-      "uncovered": 0,
-      "overtime": 0,
-      "cooks": 1
-    },
-    {
-      "date": "Tuesday, September 22",
-      "count": 7,
-      "shifts": 7,
-      "hours": 31.75,
-      "uncovered": 0,
-      "overtime": 0
-    },
-    {
-      "date": "Wednesday, September 23",
-      "count": 9,
-      "shifts": 10,
-      "hours": 36.75,
-      "uncovered": 0,
-      "overtime": 0
-    },
-    {
-      "date": "Thursday, September 24",
-      "count": 8,
-      "shifts": 8,
-      "hours": 41.75,
-      "uncovered": 0,
-      "overtime": 0
-    },
-    {
-      "date": "Friday, September 25",
-      "count": 10,
-      "shifts": 10,
-      "hours": 50.75,
-      "uncovered": 0,
-      "overtime": 0
-    },
-    {
-      "date": "Saturday, September 26",
-      "count": 11,
-      "shifts": 12,
-      "hours": 59.5,
-      "uncovered": 0,
-      "overtime": 0
-    },
-    {
-      "date": "Sunday, September 27",
-      "count": 11,
-      "shifts": 13,
-      "hours": 51.25,
-      "uncovered": 0,
-      "overtime": 0,
-      "cooks": 1
-    },
-    {
-      "date": "Monday, September 28",
-      "count": 7,
-      "shifts": 7,
-      "hours": 27.75,
-      "overtime": 0,
-      "cooks": 1,
-      "uncovered": 0
-    },
-    {
-      "date": "Tuesday, September 29",
-      "count": 7,
-      "shifts": 7,
-      "hours": 45,
-      "uncovered": 0,
-      "overtime": 0,
-      "cooks": 1
-    },
-    {
-      "date": "2026-09-30",
-      "count": 8,
-      "hours": 32,
-      "overtime": 0,
-      "uncovered": 0
-    },
-    {
-      "date": "Thursday, October 1",
-      "count": 9,
-      "shifts": 9,
-      "hours": 35,
-      "uncovered": 0,
-      "overtime": 0,
-      "cooks": 1
-    },
-    {
-      "date": "Friday, October 2",
-      "count": 12,
-      "shifts": 12,
-      "hours": 55.75,
-      "uncovered": 0,
-      "overtime": 0,
-      "cooks": 1
-    },
-    {
-      "date": "Monday, November 9",
-      "count": 7,
-      "shifts": 7,
-      "hours": 27.0,
-      "uncovered": 0,
-      "overtime": 0
-    },
-    {
-      "date": "Tuesday, November 10",
-      "count": 6,
-      "shifts": 6,
-      "hours": 25.25,
-      "uncovered": 0,
-      "overtime": 0
-    },
-    {
-      "date": "Wednesday, November 11",
-      "count": 7,
-      "shifts": 7,
-      "hours": 32.5,
-      "uncovered": 0,
-      "overtime": 0,
-      "cooks": 1
-    },
     {
       "date": "Thursday, November 12",
       "count": 8,
@@ -1873,6 +1574,26 @@
       "count": 10,
       "shifts": 10,
       "hours": 46.75,
+      "uncovered": 0,
+      "overtime": 0,
+      "cooks": 1,
+      "employeesOff": 2
+    },
+    {
+      "date": "Monday, December 28",
+      "count": 7,
+      "shifts": 7,
+      "hours": 26,
+      "uncovered": 0,
+      "overtime": 0,
+      "cooks": 1,
+      "employeesOff": 2
+    },
+    {
+      "date": "Tuesday, December 29",
+      "count": 7,
+      "shifts": 7,
+      "hours": 29.25,
       "uncovered": 0,
       "overtime": 0,
       "cooks": 1,
