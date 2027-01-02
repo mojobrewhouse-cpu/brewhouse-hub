@@ -1,73 +1,73 @@
 {
-  "date": "Friday, January 1",
+  "date": "Saturday, January 2",
   "systemStatus": {
     "level": "attention",
-    "runTime": "2027-01-01T15:04:00Z",
-    "runLabel": "FRI JAN 1 REFRESH",
-    "headline": "THU DEC 31 (NYE): net $5,023 (109 orders, 174 guests), labor 18.5%, discounts 5.3% -- +11.9% vs Wed. New Year's Day Sling: 10 staff / 55 hrs, 1 cook, 0 OT. Google Ads Dec 31: $12.55 / 18 clicks / 0 conv. Yelp not refreshed.",
+    "runTime": "2027-01-02T15:01:12Z",
+    "runLabel": "SAT JAN 2 REFRESH",
+    "headline": "FRI JAN 1 (New Year's Day): net $4,037 (86 orders, 146 guests), labor 26.8%, discounts 3.5% -- -19.6% vs NYE. Sat Sling: 9 staff / 49.25 hrs, 1 cook, 0 OT, 0 uncovered. Google Ads Jan 1: $22.36 / 36 clicks / 1 conv. Yelp not refreshed.",
     "resolvedThisRun": [
-      "Toast Dec 31 group summary loaded (net $5,023.20, labor 18.5%, discounts 5.3%).",
-      "Sling Fri Jan 1 daily report loaded (10 staff, 55 hrs, 0 uncovered, 0 OT, 1 cook -- kitchen covered).",
-      "Google Ads Dec 31 via Supermetrics: 736 impr / 18 clicks / 0 conv / $12.55.",
+      "Toast Jan 1 group summary loaded (net $4,036.57, labor 26.8%, discounts 3.5%).",
+      "Sling Sat Jan 2 daily report loaded (9 staff, 49.25 hrs, 0 uncovered, 0 OT, 1 cook -- kitchen covered).",
+      "Google Ads Jan 1 via Supermetrics: 788 impr / 36 clicks / 1 conv / $22.36.",
       "TripAdvisor: no analytics emails in last 24h.",
-      "Google reviews: no new review emails since last run."
+      "Google reviews: no review emails in last 3 days."
     ],
     "notResolvedThisRun": [
-      "Toast Dec 31: Katharine Brown was auto-clocked out -- check her NYE punch-out time.",
-      "Toast Dec 31 single-location detail (order types, void $, SDLW, 4-wk avg) not yet received.",
+      "Toast Jan 1 labor 26.8% of net -- above the 25% line on a lighter holiday day.",
+      "Toast Jan 1 single-location detail (order types, void $, SDLW, 4-wk avg) not yet received.",
       "Yelp Ads not read: Chrome not available to the scheduled run; biz.yelp.com login also expired (data from Sep 28).",
       "Google Ads and Google review stars/counts not read live in Chrome (Chrome unavailable); Supermetrics + email fallback used."
     ]
   },
   "toast": {
-    "date": "Thursday, December 31",
-    "dateISO": "2026-12-31",
-    "net": 5023.2,
-    "netSales": 5023.2,
-    "gross": 5304.15,
-    "grossSales": 5304.15,
-    "guests": 174,
+    "date": "Friday, January 1",
+    "dateISO": "2027-01-01",
+    "net": 4036.57,
+    "netSales": 4036.57,
+    "gross": 4183.05,
+    "grossSales": 4183.05,
+    "guests": 146,
     "guestsDerived": false,
-    "orders": 109,
+    "orders": 86,
     "ordersDerived": false,
-    "checks": 109,
-    "avgPerOrder": 46.08,
-    "avgOrder": 46.08,
-    "avgSalesPerOrder": 46.08,
-    "avgPerGuest": 28.87,
-    "avgSalesPerGuest": 28.87,
+    "checks": 86,
+    "avgPerOrder": 46.94,
+    "avgOrder": 46.94,
+    "avgSalesPerOrder": 46.94,
+    "avgPerGuest": 27.65,
+    "avgSalesPerGuest": 27.65,
     "avgPerCheck": null,
     "avgCheck": null,
-    "laborPct": 18.5,
-    "laborPctOfNet": 18.5,
-    "laborCost": 929.29,
+    "laborPct": 26.8,
+    "laborPctOfNet": 26.8,
+    "laborCost": 1081.8,
     "laborCostDerived": true,
-    "laborFlag": false,
-    "laborSeverity": "ok",
-    "discounts": 281.12,
-    "discountPct": 5.3,
+    "laborFlag": true,
+    "laborSeverity": "watch",
+    "discounts": 146.41,
+    "discountPct": 3.5,
     "discountsDerived": true,
-    "deferredSales": 100.0,
+    "deferredSales": 0.0,
     "refunds": 0.0,
     "refundTotal": 0.0,
     "voidAmount": null,
     "voidAmountDerived": false,
-    "voidItems": 7,
+    "voidItems": 8,
     "voidOrders": null,
     "takeoutOrders": 1,
-    "takeoutSales": 99.0,
+    "takeoutSales": 56.0,
     "dineInOrders": 0,
     "dineInSales": 0.0,
     "deliveryOrders": 0,
     "deliverySales": 0.0,
-    "cardPayments": 88,
+    "cardPayments": 77,
     "openOrders": 0,
-    "source": "Toast Group summary 'The Brewhouse Santa Barbara Group - Thursday, December 31' (2027-01-01T14:45Z). Single-location detail email not yet received at run time.",
+    "source": "Toast Group summary 'The Brewhouse Santa Barbara Group - Friday, January 1' (2027-01-02T14:25Z). Single-location detail email not yet received at run time.",
     "partial": false,
     "detailPending": true,
     "pending": false,
     "stale": false,
-    "lastUpdated": "2027-01-01T15:04:00Z",
+    "lastUpdated": "2027-01-02T15:01:12Z",
     "sdlw": {
       "net": null
     },
@@ -77,14 +77,12 @@
     "salesCategory": [],
     "orderType": [],
     "orderSource": [],
-    "netChangeVsPrevDayPct": 11.9,
+    "netChangeVsPrevDayPct": -19.6,
     "netChangeVsSDLWPct": null,
     "netChangeVsPrev4Pct": null,
-    "comparison": "vs Wed Dec 30 ($4,490): +11.9%. SDLW (Thu Dec 24) and 4-wk avg pending single-location detail.",
-    "autoClockedOut": [
-      "Katharine Brown"
-    ],
-    "note": "Thu Dec 31 (NYE): net $5,023.20 / gross $5,304.15, 109 orders, 174 guests, avg $46.08/order, $28.87/guest. Labor 18.5% (~$929 derived), discounts 5.3% (~$281 derived), $100 gift cards, 7 void items, 0 open orders. Auto-clocked out: Katharine Brown.",
+    "comparison": "vs Thu Dec 31 NYE ($5,023): -19.6%. SDLW and 4-wk avg pending single-location detail.",
+    "autoClockedOut": [],
+    "note": "Fri Jan 1 (New Year's Day): net $4,036.57 / gross $4,183.05, 86 orders, 146 guests, avg $46.94/order, $27.65/guest. Labor 26.8% (~$1,082 derived), discounts 3.5% (~$146 derived), 8 void items, 0 open orders, no auto-clock-outs.",
     "detailDiscounts": null,
     "detailGross": null,
     "closed": false
@@ -160,10 +158,10 @@
     "closed": false
   },
   "sling": {
-    "date": "Friday, January 1",
-    "count": 10,
-    "shifts": 10,
-    "hours": 55.0,
+    "date": "Saturday, January 2",
+    "count": 9,
+    "shifts": 9,
+    "hours": 49.25,
     "uncovered": 0,
     "overtime": 0,
     "employeesOff": 2,
@@ -176,7 +174,7 @@
     "bartendersScheduled": 3,
     "serversScheduled": 4,
     "baristasScheduled": 0,
-    "bussersScheduled": 2,
+    "bussersScheduled": 1,
     "barbacksScheduled": 0,
     "managersScheduled": 0,
     "overtimeFlag": false,
@@ -187,32 +185,17 @@
         "shift": null
       },
       {
-        "name": "Christine Vargas",
+        "name": "Andrew Turner",
         "role": "Bartender",
+        "shift": null
+      },
+      {
+        "name": "Cal Carter",
+        "role": "Server",
         "shift": null
       },
       {
         "name": "Gabriel Lopez galindo",
-        "role": "Server",
-        "shift": null
-      },
-      {
-        "name": "Mateo Torres",
-        "role": "Busser",
-        "shift": null
-      },
-      {
-        "name": "Augustine Arroyo",
-        "role": "Server",
-        "shift": null
-      },
-      {
-        "name": "Katharine Brown",
-        "role": "Bartender",
-        "shift": null
-      },
-      {
-        "name": "Bri Kelley",
         "role": "Server",
         "shift": null
       },
@@ -222,25 +205,35 @@
         "shift": null
       },
       {
+        "name": "Moe Danely",
+        "role": "Bartender",
+        "shift": null
+      },
+      {
+        "name": "Bri Kelley",
+        "role": "Server",
+        "shift": null
+      },
+      {
         "name": "Fred De Leon",
         "role": "Bartender",
         "shift": null
       },
       {
-        "name": "Cal Carter",
+        "name": "Noel Nunez",
         "role": "Busser",
         "shift": null
       }
     ],
-    "note": "Fri Jan 1 (New Year's Day): 10 employees / 10 shifts, 55 hrs, 2 off, 0 uncovered, 0 OT. 1 cook, 3 bartenders, 4 servers, 2 bussers.",
-    "lastUpdated": "2027-01-01T15:00:24Z",
-    "lastChecked": "2027-01-01T15:04:00Z"
+    "note": "Sat Jan 2: 9 employees / 9 shifts, 49.25 hrs, 2 off, 0 uncovered, 0 OT. 1 cook, 3 bartenders, 4 servers, 1 busser.",
+    "lastUpdated": "2027-01-02T15:00:29Z",
+    "lastChecked": "2027-01-02T15:01:12Z"
   },
   "slingLastKnown": {
-    "date": "Friday, January 1",
-    "count": 10,
-    "shifts": 10,
-    "hours": 55.0,
+    "date": "Saturday, January 2",
+    "count": 9,
+    "shifts": 9,
+    "hours": 49.25,
     "uncovered": 0,
     "overtime": 0,
     "employeesOff": 2,
@@ -253,7 +246,7 @@
     "bartendersScheduled": 3,
     "serversScheduled": 4,
     "baristasScheduled": 0,
-    "bussersScheduled": 2,
+    "bussersScheduled": 1,
     "barbacksScheduled": 0,
     "managersScheduled": 0,
     "overtimeFlag": false,
@@ -264,32 +257,17 @@
         "shift": null
       },
       {
-        "name": "Christine Vargas",
+        "name": "Andrew Turner",
         "role": "Bartender",
+        "shift": null
+      },
+      {
+        "name": "Cal Carter",
+        "role": "Server",
         "shift": null
       },
       {
         "name": "Gabriel Lopez galindo",
-        "role": "Server",
-        "shift": null
-      },
-      {
-        "name": "Mateo Torres",
-        "role": "Busser",
-        "shift": null
-      },
-      {
-        "name": "Augustine Arroyo",
-        "role": "Server",
-        "shift": null
-      },
-      {
-        "name": "Katharine Brown",
-        "role": "Bartender",
-        "shift": null
-      },
-      {
-        "name": "Bri Kelley",
         "role": "Server",
         "shift": null
       },
@@ -299,25 +277,35 @@
         "shift": null
       },
       {
+        "name": "Moe Danely",
+        "role": "Bartender",
+        "shift": null
+      },
+      {
+        "name": "Bri Kelley",
+        "role": "Server",
+        "shift": null
+      },
+      {
         "name": "Fred De Leon",
         "role": "Bartender",
         "shift": null
       },
       {
-        "name": "Cal Carter",
+        "name": "Noel Nunez",
         "role": "Busser",
         "shift": null
       }
     ],
-    "note": "Fri Jan 1 (New Year's Day): 10 employees / 10 shifts, 55 hrs, 2 off, 0 uncovered, 0 OT. 1 cook, 3 bartenders, 4 servers, 2 bussers.",
-    "lastUpdated": "2027-01-01T15:00:24Z",
-    "lastChecked": "2027-01-01T15:04:00Z"
+    "note": "Sat Jan 2: 9 employees / 9 shifts, 49.25 hrs, 2 off, 0 uncovered, 0 OT. 1 cook, 3 bartenders, 4 servers, 1 busser.",
+    "lastUpdated": "2027-01-02T15:00:29Z",
+    "lastChecked": "2027-01-02T15:01:12Z"
   },
   "slingToday": {
-    "date": "Friday, January 1",
-    "count": 10,
-    "shifts": 10,
-    "hours": 55.0,
+    "date": "Saturday, January 2",
+    "count": 9,
+    "shifts": 9,
+    "hours": 49.25,
     "uncovered": 0,
     "overtime": 0,
     "employeesOff": 2,
@@ -330,7 +318,7 @@
     "bartendersScheduled": 3,
     "serversScheduled": 4,
     "baristasScheduled": 0,
-    "bussersScheduled": 2,
+    "bussersScheduled": 1,
     "barbacksScheduled": 0,
     "managersScheduled": 0,
     "overtimeFlag": false,
@@ -341,32 +329,17 @@
         "shift": null
       },
       {
-        "name": "Christine Vargas",
+        "name": "Andrew Turner",
         "role": "Bartender",
+        "shift": null
+      },
+      {
+        "name": "Cal Carter",
+        "role": "Server",
         "shift": null
       },
       {
         "name": "Gabriel Lopez galindo",
-        "role": "Server",
-        "shift": null
-      },
-      {
-        "name": "Mateo Torres",
-        "role": "Busser",
-        "shift": null
-      },
-      {
-        "name": "Augustine Arroyo",
-        "role": "Server",
-        "shift": null
-      },
-      {
-        "name": "Katharine Brown",
-        "role": "Bartender",
-        "shift": null
-      },
-      {
-        "name": "Bri Kelley",
         "role": "Server",
         "shift": null
       },
@@ -376,38 +349,48 @@
         "shift": null
       },
       {
+        "name": "Moe Danely",
+        "role": "Bartender",
+        "shift": null
+      },
+      {
+        "name": "Bri Kelley",
+        "role": "Server",
+        "shift": null
+      },
+      {
         "name": "Fred De Leon",
         "role": "Bartender",
         "shift": null
       },
       {
-        "name": "Cal Carter",
+        "name": "Noel Nunez",
         "role": "Busser",
         "shift": null
       }
     ],
-    "note": "Fri Jan 1 (New Year's Day): 10 employees / 10 shifts, 55 hrs, 2 off, 0 uncovered, 0 OT. 1 cook, 3 bartenders, 4 servers, 2 bussers.",
-    "lastUpdated": "2027-01-01T15:00:24Z",
-    "lastChecked": "2027-01-01T15:04:00Z"
+    "note": "Sat Jan 2: 9 employees / 9 shifts, 49.25 hrs, 2 off, 0 uncovered, 0 OT. 1 cook, 3 bartenders, 4 servers, 1 busser.",
+    "lastUpdated": "2027-01-02T15:00:29Z",
+    "lastChecked": "2027-01-02T15:01:12Z"
   },
   "googleAds": {
-    "lastUpdated": "2027-01-01T15:04:00Z",
+    "lastUpdated": "2027-01-02T15:01:12Z",
     "accountDailyBudget": 30.0,
     "yesterday": {
-      "date": "December 31, 2026",
-      "spend": 12.55,
-      "impressions": 736,
-      "clicks": 18,
-      "conversions": 0.0,
-      "cpc": 0.7,
-      "ctr": 2.4,
+      "date": "January 1, 2027",
+      "spend": 22.36,
+      "impressions": 788,
+      "clicks": 36,
+      "conversions": 1.0,
+      "cpc": 0.62,
+      "ctr": 4.6,
       "clicksDerived": false,
       "conversionsCalculating": false,
       "overBudgetFlag": false,
       "overBudgetAbs": 0.0,
       "overBudgetPct": 0.0,
       "noRowsReturned": false,
-      "note": "Dec 31 (acct 343-687-4835, via Supermetrics API): 736 impr / 18 clicks / 0 conv / $12.55. Dec 30 re-checked: 822 / 31 / 0 / $19.82 (unchanged)."
+      "note": "Jan 1 (acct 343-687-4835, via Supermetrics API): 788 impr / 36 clicks / 1 conv / $22.36. Dec 31 re-checked: 736 / 18 / 0 / $12.55 (unchanged)."
     },
     "campaigns": [
       {
@@ -600,6 +583,10 @@
       {
         "date": "2026-12-31",
         "spend": 12.55
+      },
+      {
+        "date": "2027-01-01",
+        "spend": 22.36
       }
     ],
     "budgetAlerts24h": 0,
@@ -738,8 +725,8 @@
     "adReports24h": 0,
     "items": [],
     "note": "Dec 25 run: no analytics@hm2.tripadvisor.com email in the last 24h.",
-    "lastChecked": "2027-01-01T15:04:00Z",
-    "note24h": "Jan 1 run: no analytics@hm2.tripadvisor.com emails in last 24h."
+    "lastChecked": "2027-01-02T15:01:12Z",
+    "note24h": "Jan 2 run: no analytics@hm2.tripadvisor.com emails in last 24h."
   },
   "reservations": {
     "lastUpdated": "2027-01-02",
@@ -799,7 +786,7 @@
   },
   "reviews": {
     "lastUpdated": "2026-12-31T15:02:05Z",
-    "note": "Jan 1 run (email fallback; Chrome unavailable): no new GBP review emails for either listing since Melissa Cruz (Dec 29, already counted). Star ratings/counts carried forward, not re-read live.",
+    "note": "Jan 2 run (email fallback; Chrome unavailable): no GBP review emails in the last 3 days for either listing. Star ratings/counts carried forward, not re-read live.",
     "discrepancyFlag": true,
     "discrepancyDetail": "The per-profile 'Unreplied' tab widget (both on The Brewhouse and Brewhouse Coffee) undercounts unanswered reviews due to a non-responsive scroll region. The unified business.google.com/reviews console with pagination is the more reliable source and was used for this run's full recount.",
     "brewhouse": {
@@ -1096,56 +1083,56 @@
     "holidayHoursPrompt": "2026-12-22 GBP email: 'The Brewhouse, are you open on New Year's Day?' -- set New Year's Day (and Christmas Eve) holiday hours in Business Profile.",
     "holidayHoursPromptDate": "2026-12-22"
   },
-  "lastUpdated": "2027-01-01T15:04:00Z",
+  "lastUpdated": "2027-01-02T15:01:12Z",
   "toastPrevDay": {
-    "date": "Wednesday, December 30",
-    "dateISO": "2026-12-30",
-    "net": 4489.57,
-    "netSales": 4489.57,
-    "gross": 4677.5,
-    "grossSales": 4677.5,
-    "guests": 165,
+    "date": "Thursday, December 31",
+    "dateISO": "2026-12-31",
+    "net": 5023.2,
+    "netSales": 5023.2,
+    "gross": 5304.15,
+    "grossSales": 5304.15,
+    "guests": 174,
     "guestsDerived": false,
-    "orders": 84,
+    "orders": 109,
     "ordersDerived": false,
-    "checks": 84,
-    "avgPerOrder": 53.45,
-    "avgOrder": 53.45,
-    "avgSalesPerOrder": 53.45,
-    "avgPerGuest": 27.21,
-    "avgSalesPerGuest": 27.21,
+    "checks": 109,
+    "avgPerOrder": 46.08,
+    "avgOrder": 46.08,
+    "avgSalesPerOrder": 46.08,
+    "avgPerGuest": 28.87,
+    "avgSalesPerGuest": 28.87,
     "avgPerCheck": null,
     "avgCheck": null,
-    "laborPct": 23.8,
-    "laborPctOfNet": 23.8,
-    "laborCost": 1068.52,
+    "laborPct": 18.5,
+    "laborPctOfNet": 18.5,
+    "laborCost": 929.29,
     "laborCostDerived": true,
     "laborFlag": false,
     "laborSeverity": "ok",
-    "discounts": 187.1,
-    "discountPct": 4.0,
+    "discounts": 281.12,
+    "discountPct": 5.3,
     "discountsDerived": true,
-    "deferredSales": 0.0,
+    "deferredSales": 100.0,
     "refunds": 0.0,
     "refundTotal": 0.0,
     "voidAmount": null,
     "voidAmountDerived": false,
     "voidItems": 7,
     "voidOrders": null,
-    "takeoutOrders": 0,
-    "takeoutSales": 0.0,
+    "takeoutOrders": 1,
+    "takeoutSales": 99.0,
     "dineInOrders": 0,
     "dineInSales": 0.0,
     "deliveryOrders": 0,
     "deliverySales": 0.0,
-    "cardPayments": 69,
+    "cardPayments": 88,
     "openOrders": 0,
-    "source": "Toast Group summary 'The Brewhouse Santa Barbara Group - Wednesday, December 30' (2026-12-31T14:29Z). Single-location detail email not yet received at run time.",
+    "source": "Toast Group summary 'The Brewhouse Santa Barbara Group - Thursday, December 31' (2027-01-01T14:45Z). Single-location detail email not yet received at run time.",
     "partial": false,
     "detailPending": true,
     "pending": false,
     "stale": false,
-    "lastUpdated": "2026-12-31T15:02:05Z",
+    "lastUpdated": "2027-01-01T15:04:00Z",
     "sdlw": {
       "net": null
     },
@@ -1155,20 +1142,22 @@
     "salesCategory": [],
     "orderType": [],
     "orderSource": [],
-    "netChangeVsPrevDayPct": 13.3,
+    "netChangeVsPrevDayPct": 11.9,
     "netChangeVsSDLWPct": null,
     "netChangeVsPrev4Pct": null,
-    "comparison": "vs Tue Dec 29 ($3,964): +13.3%. SDLW (Wed Dec 23) and 4-wk avg pending single-location detail.",
-    "autoClockedOut": [],
-    "note": "Wed Dec 30: net $4,489.57 / gross $4,677.50, 84 orders, 165 guests, avg $53.45/order, $27.21/guest. Labor 23.8% (~$1,069 derived), discounts 4.0% (~$187 derived), 7 void items, 0 open orders, no auto-clock-outs.",
+    "comparison": "vs Wed Dec 30 ($4,490): +11.9%. SDLW (Thu Dec 24) and 4-wk avg pending single-location detail.",
+    "autoClockedOut": [
+      "Katharine Brown"
+    ],
+    "note": "Thu Dec 31 (NYE): net $5,023.20 / gross $5,304.15, 109 orders, 174 guests, avg $46.08/order, $28.87/guest. Labor 18.5% (~$929 derived), discounts 5.3% (~$281 derived), $100 gift cards, 7 void items, 0 open orders. Auto-clocked out: Katharine Brown.",
     "detailDiscounts": null,
     "detailGross": null,
     "closed": false
   },
   "toastPending": {
-    "date": "2026-12-30",
-    "note": "Wed Dec 30 group summary loaded; single-location detail (order types, voids $, SDLW, 4-wk avg) not yet received at run time. Tue Dec 29 detail email arrived 2026-12-30T15:40Z (not parsed into dashboard).",
-    "lastChecked": "2026-12-31T15:02:05Z",
+    "date": "2027-01-01",
+    "note": "Fri Jan 1 group summary loaded; single-location detail not yet received at run time.",
+    "lastChecked": "2027-01-02T15:01:12Z",
     "resolved": false
   },
   "payroll": {
@@ -1728,6 +1717,16 @@
       "count": 10,
       "shifts": 10,
       "hours": 55.0,
+      "uncovered": 0,
+      "overtime": 0,
+      "cooks": 1,
+      "employeesOff": 2
+    },
+    {
+      "date": "Saturday, January 2",
+      "count": 9,
+      "shifts": 9,
+      "hours": 49.25,
       "uncovered": 0,
       "overtime": 0,
       "cooks": 1,
